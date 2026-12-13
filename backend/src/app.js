@@ -23,6 +23,8 @@ app.use(
 );
 
 app.use(express.json());
+
+app.set("trust proxy", 1);
 app.use(express.urlencoded({ extended: true }));
 
 // Must be registered before routes

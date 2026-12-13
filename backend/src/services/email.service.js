@@ -9,6 +9,9 @@ const transporter = nodemailer.createTransport({
         user: config.EMAIL.USER,
         pass: config.EMAIL.PASS,
     },
+    connectionTimeout: 10000,
+    greetingTimeout: 10000,
+    socketTimeout: 15000,
 });
 
 export const sendVerificationOtpEmail = async (toEmail, name, otp) => {
